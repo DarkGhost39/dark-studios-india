@@ -1,0 +1,3 @@
+REPLACE THIS WITH YOUR logo.png FILE
+Recommended: 200x60px PNG with transparent background
+Name it exactly: logo.png
